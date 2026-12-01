@@ -1,4 +1,4 @@
-duckdb==2.0.0
+duckdb==2.0.1
 mapbox-vector-tile==2.2.0
 numpy==2.4.6
 pmtiles==3.8.1
